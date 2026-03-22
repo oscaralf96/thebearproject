@@ -30,7 +30,7 @@ services:
             # - redis
             # - es
         networks:
-            - backend_krakenlabs-api
+            - bearproject-api
 
     bearproject_postgres:
         container_name: bearproject_postgres
@@ -43,14 +43,14 @@ services:
         env_file:
             - ./.envs/.dev/.postgres
         networks:
-            - backend_krakenlabs-api
+            - bearproject-api
 
     # mailhs-api
 
     # redis:
     #     image: redis:7-alpine
     #     networks:
-    #         - krakenlabs-api
+    #         - bearproject-api
 
     # celery_worker:
     #     build:
@@ -67,7 +67,7 @@ services:
     #         - postgres
     #         - mailhog
     #     networks:
-    #         - krakenlabs-api
+    #         - bearproject-api
 
     # flower:
     #     build:
@@ -85,7 +85,7 @@ services:
     #         - redis
     #         - postgres
     #     networks:
-    #         - krakenlabs-api
+    #         - bearproject-api
 
     bearproject_nginx:
         container_name: bearproject_nginx
@@ -99,13 +99,13 @@ services:
             context: ./docker/local/nginx
             dockerfile: Dockerfile
         ports:
-            - "8081:80"
+            - "8080:80"
         networks:
-            - backend_krakenlabs-api
+            - bearproject-api
 
 networks:
-    backend_krakenlabs-api:
-        external: true 
+    bearproject-api:
+        driver: bridge
 
 volumes:
     static_volume:
