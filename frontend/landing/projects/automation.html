@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles Técnicos | The Bear Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #020617; color: #94a3b8; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.05); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2 hover:opacity-80 transition">
+                <i data-lucide="arrow-left" class="text-blue-500"></i>
+                <span class="text-white font-bold uppercase tracking-tighter">Back to Lab</span>
+            </a>
+            <div class="text-[10px] mono text-slate-500 uppercase tracking-widest">Project Documentation v1.0</div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="mb-12">
+                <span id="project-tag" class="text-blue-500 font-bold mono text-xs uppercase tracking-widest">Architecture Blueprint</span>
+                <h1 id="project-title" class="text-4xl md:text-6xl font-black text-white mt-4 mb-6 uppercase tracking-tighter">ETL AUTOMATION</h1>
+                <p id="project-description" class="text-xl leading-relaxed text-slate-400">Flujos de trabajo automatizados que orquestan la ingesta, limpieza y validación de grandes volúmenes de datos, transformando la información desestructurada en activos listos para BI.</p>
+            </div>
+
+            <div class="glass rounded-3xl p-4 mb-16 shadow-2xl">
+                <img id="project-image" src="/img/automations.png" alt="Arquitectura del Proyecto" class="w-full h-auto rounded-2xl">
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="md:col-span-2 space-y-12">
+                    <section>
+                        <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                            <i data-lucide="target" class="text-blue-500 w-5 h-5"></i> El Desafío
+                        </h2>
+                        <p id="project-challenge" class="text-slate-400 leading-relaxed">
+                            Procesos de limpieza de datos en Excel que consumen horas hombre.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                            <i data-lucide="layers" class="text-blue-500 w-5 h-5"></i> Solución Técnica
+                        </h2>
+                        <p id="project-solution" class="text-slate-400 leading-relaxed">
+                            Pipelines automatizados en Python que limpian y catalogan datos en tiempo real.
+                        </p>
+                    </section>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="glass p-6 rounded-2xl">
+                        <h3 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Stack Tecnológico</h3>
+                        <div id="project-stack" class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-orange-500/10 border border-orange-500/20 rounded-full text-[10px] mono text-orange-400">AWS Glue</span>
+<span class="px-3 py-1 bg-orange-500/10 border border-orange-500/20 rounded-full text-[10px] mono text-orange-400">Python Pandas</span>
+<span class="px-3 py-1 bg-orange-500/10 border border-orange-500/20 rounded-full text-[10px] mono text-orange-400">S3 Events</span>
+<span class="px-3 py-1 bg-orange-500/10 border border-orange-500/20 rounded-full text-[10px] mono text-orange-400">Step Functions</span>
+                            </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl border-l-4 border-l-blue-500">
+                        <h3 class="text-white font-bold mb-2 uppercase text-xs tracking-widest">Business Value</h3>
+                        <p id="project-value" class="text-sm text-slate-400 italic">
+                            Integridad de Datos:
+Minimiza el costo del error humano. Al automatizar la limpieza de datos, garantiza que sus decisiones estratégicas se basen en información 100% verídica, eliminando los reportes contradictorios entre departamentos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-12 text-center border-t border-slate-900">
+        <p class="text-[10px] text-slate-500 uppercase tracking-widest">The Bear Lab © 2026 | Guatemala City</p>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+db_password = "SuperSecurePassword123!"
+bucket_name = "oscar-dev-bearlab-frontend"
+env_name = "dev"
+aws_region = "us-east-1"
+aws_profile = "bearlab-dev"
+db_user = "bearlab_user"
+account_id = "160885295138"
