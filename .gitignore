@@ -175,7 +175,7 @@ cython_debug/
 
 
 # Local .terraform directories (contains plugins and modules)
-iac/*/.terraform/
+**/.terraform/*
 
 # .tfstate files (contain sensitive infrastructure data)
 iac/*/*.tfstate
